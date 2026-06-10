@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+*.idea/      # PyCharm 配置文件
+.DS_Store    # Mac 系统文件
